@@ -1,12 +1,12 @@
---create table employee(
---id int,
---name varchar(50),
---salary int,
---managerid int);
---insert into employee values(1,'joe',700000,3);
---insert into employee values(2,'henry',800000,4);
---insert into employee values(3,'sam',600000,null);
---insert into employee values(4,'max',900000,null);
+create table employee(
+id int,
+name varchar(50),
+salary int,
+managerid int);
+insert into employee values(1,'joe',700000,3);
+insert into employee values(2,'henry',800000,4);
+insert into employee values(3,'sam',600000,null);
+insert into employee values(4,'max',900000,null);
 
 select * from employee;
 
